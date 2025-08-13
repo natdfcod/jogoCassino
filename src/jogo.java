@@ -46,7 +46,7 @@ public class jogo {
         do {
             valor-=100;
             for (int i = 0; i < 3; i++) {
-                numRodada[i] = random.nextInt(19);
+                numRodada[i] = random.nextInt(20);
                 if (numRodada[i] <= 3) {
                     finalIcon[i] = icon[0];
                 } else if (numRodada[i] <= 6) {
